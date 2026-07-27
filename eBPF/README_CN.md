@@ -8,7 +8,7 @@
 
 ## test
 
-`test` 项目当你出发内核`do_unlinkat`方法的时候打印一些数据(当你rm文件的时候触发)
+`test` 项目当你触发内核`do_unlinkat`方法的时候打印一些数据(当你rm文件的时候触发)
 
 ```shell
 $ cd examples/c
